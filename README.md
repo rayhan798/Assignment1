@@ -1,4 +1,3 @@
-# TypeScript Assignment – Problems 1–8
 
 ##  Blog Post (Bangla)
 
